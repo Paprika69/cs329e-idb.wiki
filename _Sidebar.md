@@ -2,5 +2,5 @@
 * [[Introduction|Introduction]]
 * [[Design|Design]]
 * [[Tools|Tools]]
-* Plan It Poker
+* [[Hosting|Hosting]]
 * [[ critique|project critique]]
