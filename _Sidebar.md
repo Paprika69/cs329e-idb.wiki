@@ -1,4 +1,4 @@
-* Home
+* [[home|home]]
 * Introduction
 * Design
 * Tools
