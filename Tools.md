@@ -1,5 +1,5 @@
 We used the following tools to work as a group and create our website:
-
+## Front end
 ### HyperText Markup Language (HTML)
 
 HTML is the markup language we used for creating our web pages. HTML provides us with tags to design webpages in a structured way. HTML also has tags to embed images, videos and link to other web pages.
@@ -50,6 +50,7 @@ Namecheap is a website that allows you to find and purchase domain names to use 
 
 We used Namecheap to purchase the domain name musicmadness.me in order to have a way to reach the website without using the default GitHub URL. This also allows us to keep the same domain name when hosting on Digital Ocean.
 
+## Back end
 ### Flask
 
 Flask is a micro web framework written in Python. It is a micro web framework because it does not require any tools or libraries to be used. It is based on Werkzeug, Jinja 2 and good intentions.
