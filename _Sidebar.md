@@ -1,7 +1,6 @@
 * [[home|home]]
-* Introduction
-* Design
-* Tools
-* Hosting
+* [[Introduction|Introduction]]
+* [[Design|Design]]
+* [[Tools|Tools]]
 * Plan It Poker
-* Critique
+* [[ critique|project critique]]
