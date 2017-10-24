@@ -1,4 +1,4 @@
-Home
+Home<http://github.com/>
 Introduction
 Design
 Tools
