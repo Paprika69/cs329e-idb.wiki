@@ -14,10 +14,9 @@ This is the third project for CS329E Elements of Software Engineering at the Uni
 Go to the [[Introduction|Introduction]] page to view the details about this project.
 
 ## Team Members:
-Shengke Zhou    
-Kaijuan Xing         
-Qiuying Jiang            
-Yang Zhong 
-Xin Su   
-
+Shengke Zhou     https://github.com/skzhou  
+Kaijuan Xing     https://github.com/KaijuanXing      
+Qiuying Jiang    https://github.com/Paprika69         
+Yang Zhong       https://github.com/cs329yangzhong  
+Xin Su           https://github.com/suzixinsu
 
