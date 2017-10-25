@@ -1,5 +1,5 @@
 We used the following tools to work as a group and create our website:
-## collaborative／version control
+## Collaborative／version control
 ### Slack
 
 Slack is a cloud-based team collaboration tool. The name is an acronym for "Searchable Log of All Conversation and Knowledge".
@@ -13,7 +13,7 @@ GitHub is a web-based version control repository. It offers all the functionalit
 We used GitHub to easily code collaboratively. It allowed us to all work on the same website separately through pulling and pushing the same files from GitHub to our devices. It gave us an organized way to keep track of what issues need to be completed. GitHub also haves a wiki feature where we described our project in detail.
 
 Our Repository - https://github.com/Paprika69/cs329e-idb
-## hosting 
+## Hosting 
 ### Namecheap
 
 Namecheap is a website that allows you to find and purchase domain names to use for your website. They make purchasing a domain easy and affordable. For more information on how to set up your domain name with GitHub Pages check out the hosting page.
