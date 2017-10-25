@@ -11,17 +11,17 @@ Add, commit, and push changes to the public repo to add to your website
 You can now add more pages to your repo and create any type of website you desire
 The name of our public repo was https://github.com/Paprika69/cs329e-idb
 
-# Google Could Plarform deploy 
+Google Could Plarform deploy 
 
-## Create a GCP account and create a project in App Engine
-## Configure .yaml and requirements.txt files
-## Go to Google Cloud Shell to deploy the website or deploy on local terminal after downloading GCP SDK
+Create a GCP account and create a project in App Engine
+Configure .yaml and requirements.txt files
+Go to Google Cloud Shell to deploy the website or deploy on local terminal after downloading GCP SDK
 
-# Namecheap
+Namecheap
 
-## Find a domain that hasn't been taken by someone else on Namecheap for Education
-## Go to GCP custom domain section to add the domain and get it certified by Google
-## Add DNS records to the domain on Namecheap
+Find a domain that hasn't been taken by someone else on Namecheap for Education
+Go to GCP custom domain section to add the domain and get it certified by Google
+Add DNS records to the domain on Namecheap
 
 
 
