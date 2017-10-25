@@ -21,6 +21,8 @@ Namecheap is a website that allows you to find and purchase domain names to use 
 We used Namecheap to purchase the domain name musicmadness.me in order to have a way to reach the website without using the default GitHub URL. This also allows us to keep the same domain name when hosting on Digital Ocean.
 ### Google Cloud Platform 
 
+Google Cloud Platform, offered by Google, is a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user products, such as Google Search and YouTube.Alongside a set of management tools, it provides a series of modular cloud services including computing, data storage, data analytics and machine learning.
+We used GCP to deploy our website using the app engine such that our website could be visited not only on the local machine.
 
 
 
