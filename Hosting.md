@@ -11,7 +11,7 @@ Add, commit, and push changes to the public repo to add to your website
 You can now add more pages to your repo and create any type of website you desire
 The name of our public repo was https://github.com/Paprika69/cs329e-idb
 
-## Google Could Plarform deploy 
+## Google Could Platform deploy 
 
 Create a GCP account and create a project in App Engine
 Configure .yaml and requirements.txt files
