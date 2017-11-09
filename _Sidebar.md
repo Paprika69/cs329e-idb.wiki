@@ -1,6 +1,6 @@
 * [[Home|home]]
 * [[Introduction|Introduction]]
 * [[Design|Design]]
-* [[Database Server|PostgreSQL and SQLite Server]]
+* [[Database Server|PostgreSQL and SQLite server]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]  
