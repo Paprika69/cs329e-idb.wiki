@@ -34,5 +34,9 @@ In addition to that, the Authors model has a one-to-many relationships with the 
 ### Publishers:
 The Publisher model includes the publisher's name, when it was founded, its location, a brief description, the publisher's parent company and its website. 
 
+## Unit Test
+![bookmodel](https://github.com/Paprika69/cs329e-idb/blob/master/static/images/Bookshoot.png) . 
+![df](https://github.com/Paprika69/cs329e-idb/blob/master/static/images/pubdata.png) . 
+![](https://github.com/Paprika69/cs329e-idb/blob/master/static/images/authordata.png)
 
 
