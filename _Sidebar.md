@@ -1,5 +1,5 @@
-* [[home|home]]
+* [[Home|home]]
 * [[Introduction|Introduction]]
 * [[Design|Design]]
 * [[Tools|Tools]]
-* [[Hosting|Hosting]]
+* [[Hosting|Hosting]]  
