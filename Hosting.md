@@ -15,7 +15,9 @@ The name of our public repo was https://github.com/Paprika69/cs329e-idb
 
 Create a GCP account and create a project in App Engine
 Configure .yaml and requirements.txt files
-Go to Google Cloud Shell to deploy the website or deploy on local terminal after downloading GCP SDK
+Go to Google Cloud Shell to deploy the website or deploy on local terminal after downloading GCP SDK by using command below:
+`gcloud app deploy`
+
 
 ## Namecheap
 
