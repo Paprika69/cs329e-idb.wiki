@@ -1,6 +1,3 @@
-# Introduction
-
-
 ## Overview
 
 This project is a book searching website for readers all around the world. Our website gives users an easy way to navigate through and get data on different parts of the books library. In one place you can find information on authors, their books, and the publishes they belong to. There is no longer any need to search through the Internet to find all of the information that can easily be found on our website.
