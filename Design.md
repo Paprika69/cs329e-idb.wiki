@@ -1,6 +1,6 @@
    ####   Trying to set a sets of models that could build many to many relationships between the three main models, the books, the authors and the publisher. Our goal is to make the relationship between books and authors, and the relationship between books and publishers could be two-sides. However, the relationship between the author and the publisher is not so important and we did not form a back and forth relationship between the publishers and the authors.
 ## Data Sources
-In our project, the data were provided by our instructor Professor Fares Fraij. This set of data is about hundreds of books. Of each book, the books' the publisher's and the author's information were provided. all information are stored in a json file and we load the json file in our [parse.py](https://github.com/Paprika69/cs329e-idb/blob/master/parser.py) file to make use of all the data to fill in the empty database.
+In our project, the data were provided by our instructor Professor Fares Fraij. This set of data is about hundreds of books. Of each book, the books' the publisher's and the author's information were provided. all information are stored in a json file and we load the json file in our [parser.py](https://github.com/Paprika69/cs329e-idb/blob/master/parser.py) file to make use of all the data to fill in the empty database.
 
 ## Data Models
 We first create three separate models, which are books, authors and publishers. Of each model, many to many relationships are constructed so that different models could be connected.
