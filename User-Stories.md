@@ -1,4 +1,4 @@
-According to the Extreme Programming, each user story is a short description of the behavior of the system, from the point of view of the user of the system. Our 11 user stories are written throng Planning Poker: [planning poker](https://play.planningpoker.com/play/game/hmioc013)
+According to the Extreme Programming, each user story is a short description of the behavior of the system, from the point of view of the user of the system. Our 11 user stories are written throng [Planning Poker](https://play.planningpoker.com/play/game/hmioc013).
 
 ## Create Three Static HTML Pages for Books, Authors and Publishers
 You need to collect data on books, authors, and publishers. Then create three static HTML pages: books, authors and publishers. For Books page, it will have Title, Google ID, Publication Data, Authors and Publishers attributes; Authors page will have Name, Born, Nationality, Education, Books and Publishers attributes; Publishers page will have Name, Founded, Location, Books and Authors attributes.
