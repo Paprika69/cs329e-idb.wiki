@@ -1,6 +1,6 @@
 # Welcome to the cs329e-idb wiki!
 
-_OUR WEBSITE_   [Books start here changed the world!](http://www.cs339e.me/) URL: http://www.cs339e.me/
+_OUR WEBSITE_   [Books start here changed the world!](http://www.cs339e.me/) URL: http://www.boooks.me/
 
 ## Team: Five guys
 
