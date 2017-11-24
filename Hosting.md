@@ -1,4 +1,4 @@
-# GitHub Pages
+## GitHub Pages
 
 Every GitHub account allows you to host one website that can be edited directly from a GitHub repository.
 
