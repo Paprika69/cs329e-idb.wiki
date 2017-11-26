@@ -29,3 +29,12 @@ From the publishers model page the five attributes that are given to the user ar
 * Sort the list of books, authors and publishers provided by FiveGuys Book-search.
 * See the list of books, authors and publishers page by page.
 * Learn more about the website creators.
+
+## Implementation
+We use Model-Viewer-Controller (MVC) to organize our components which allows for efficient code reuse and parallel development. 
+### Front-end
+Based on Bootstrap framework, we customized our own UI. We also used jquery library to add interaction and responsiveness to our website including DataTable for sorting and searching authors/books/publishers information, owl carousel for sliding effect and etc. 
+### Back-end
+Flask is a good python web framework that we used for the project. It comes with Jinja2 which helps to render html template. We also used Flask-sqlalchemy which serves as the middleware to translate python snippet to SQL code. It also makes it easier to connect with a database. We choose sqllite as our database support which is lightweight and adaptable to multiple platforms.
+### Test
+Unittest that python provides is a very useful library to finish unit test. It works perfect with sql-alchemy to test add/delete/update/search performance.
