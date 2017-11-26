@@ -1,6 +1,7 @@
 * [[Home|home]]
 * [[Introduction|Introduction]]
 * [[Design|Design]]
+* [[Search Capability| Search Capability]]
 * [[Database Server|DB server]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]  
