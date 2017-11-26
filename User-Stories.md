@@ -1,4 +1,5 @@
-According to the Extreme Programming, each user story is a short description of the behavior of the system, from the point of view of the user of the system. Our 11 user stories are written through [Planning Poker](https://play.planningpoker.com/play/game/hmioc013).
+According to the Extreme Programming, each user story is a short description of the behavior of the system, from the point of view of the user of the system. Our 11 user stories are written through [Planning Poker](https://play.planningpoker.com/play/game/hmioc013).   
+<img src="https://github.com/Paprika69/cs329e-idb/blob/master/static/images/plan.jpg" width="900px" height="500px" />
 
 ## Create Three Static HTML Pages for Books, Authors and Publishers
 You need to collect data on books, authors, and publishers. Then create three static HTML pages: books, authors and publishers. For Books page, it will have Title, Google ID, Publication Data, Authors and Publishers attributes; Authors page will have Name, Born, Nationality, Education, Books and Publishers attributes; Publishers page will have Name, Founded, Location, Books and Authors attributes.
@@ -32,4 +33,3 @@ You need to find a way to host the website and provide a user-friendly URL of th
 
 ## Create Wiki of the Website
 Now, it's the time to start creating the Wiki of how you implemented the website including introduction, design, the structure of the database and how to host the website.
-
