@@ -3,6 +3,7 @@
 * [[Design|Design]]
 * [[Search Capability| Search Capability]]
 * [[Database Server|DB server]]
+* [[User Stories|User Stories]]
 * [[Tools|Tools]]
 * [[Hosting|Hosting]]  
-* [[User Stories|User Stories]]
+* [[Self Critique| Self Critique]]
