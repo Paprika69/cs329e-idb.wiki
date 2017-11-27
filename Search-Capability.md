@@ -10,12 +10,14 @@ We used `<table id="table" class="table table-striped table-bordered table-hover
 
 ### Calling the Search API
 To implement the search function, we called the global search API by using
-` <script>`
-      `$(document).ready(function() {`
-        `$('#table').DataTable({`
-          `"order": [[ 0, "asc" ]],`
-          `"iDisplayLength": 50`
-        `});`
-      `});`
- `</script>`
+```` 
+<script>
+      $(document).ready(function() {
+        $('#table').DataTable({
+          "order": [[ 0, "asc" ]],
+          "iDisplayLength": 50
+        });
+      });
+ </script>
+```
 This JavaScript also made our table sortable and can change entries that are shown each page. 
