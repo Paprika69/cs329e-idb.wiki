@@ -19,5 +19,3 @@ To implement the search function, we called the global search API by using the J
         });
       });
  </script>
-```
-
