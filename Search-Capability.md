@@ -9,13 +9,13 @@ We imported the JavaScript source by adding `<script src="https://cdn.datatables
 We used `<table id="table" class="table table-striped table-bordered table-hover" cellspacing="0" width="100%">` to customise our table and added each header and row by using `<thead>` and `<tr>`.
 
 ### Calling the Search API
-To implement the search function, we called the global search API by using `<script>
-      $(document).ready(function() {
-        $('#table').DataTable({
-          "order": [[ 0, "asc" ]],
-          "iDisplayLength": 50
-        });
-
-      });
-    </script>`
+To implement the search function, we called the global search API by using
+` <script>`
+      `$(document).ready(function() {`
+        `$('#table').DataTable({`
+          `"order": [[ 0, "asc" ]],`
+          `"iDisplayLength": 50`
+        `});`
+      `});`
+ `</script>`
 This JavaScript also made our table sortable and can change entries that are shown each page. 
